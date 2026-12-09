@@ -1,0 +1,206 @@
+[
+  {
+    "source": "Data transcribed from the two user-supplied tables; no recalculation.",
+    "x": [
+      1.0,
+      2.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0
+    ],
+    "left_y": [
+      0.56,
+      1.02,
+      1.96,
+      2.43,
+      2.9,
+      3.82
+    ],
+    "right_y": [
+      56.0,
+      51.0,
+      49.0,
+      48.6,
+      48.3,
+      47.7
+    ],
+    "settings": {
+      "stem": "01_continuous_output_efficiency",
+      "source": "continuous",
+      "title": "Continuous laser irradiation: energy branch output and efficiency",
+      "x": "Continuous_laser_power_W",
+      "left": "Pmpp_W",
+      "right": "Efficiency_percent",
+      "xlabel": "Continuous laser output power (W)",
+      "ylabel": "Maximum output power at MPP (W)",
+      "rlabel": "Power conversion efficiency (%)",
+      "ylim": [
+        0,
+        4.5
+      ],
+      "ystep": 0.5,
+      "yfmt": "%.1f",
+      "rlim": [
+        40,
+        60
+      ],
+      "rstep": 2,
+      "rfmt": "%.0f"
+    },
+    "font": "Liberation Serif, with SVG text converted to vector paths"
+  },
+  {
+    "source": "Data transcribed from the two user-supplied tables; no recalculation.",
+    "x": [
+      1.0,
+      2.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0
+    ],
+    "left_y": [
+      5.678,
+      5.676,
+      5.79,
+      5.875,
+      5.878,
+      5.88
+    ],
+    "right_y": [
+      0.098,
+      0.18,
+      0.338,
+      0.413,
+      0.493,
+      0.65
+    ],
+    "settings": {
+      "stem": "02_continuous_voltage_current",
+      "source": "continuous",
+      "title": "Continuous laser irradiation: energy branch MPP voltage and current",
+      "x": "Continuous_laser_power_W",
+      "left": "Vmpp_V",
+      "right": "Impp_A",
+      "xlabel": "Continuous laser output power (W)",
+      "ylabel": "Voltage at MPP (V)",
+      "rlabel": "Current at MPP (A)",
+      "ylim": [
+        5.5,
+        6
+      ],
+      "ystep": 0.1,
+      "yfmt": "%.1f",
+      "rlim": [
+        0,
+        0.8
+      ],
+      "rstep": 0.1,
+      "rfmt": "%.1f"
+    },
+    "font": "Liberation Serif, with SVG text converted to vector paths"
+  },
+  {
+    "source": "Data transcribed from the two user-supplied tables; no recalculation.",
+    "x": [
+      1.0,
+      2.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0
+    ],
+    "left_y": [
+      0.42,
+      0.88,
+      1.8,
+      2.23,
+      2.7,
+      3.58
+    ],
+    "right_y": [
+      42.0,
+      44.0,
+      45.0,
+      44.6,
+      45.0,
+      44.7
+    ],
+    "settings": {
+      "stem": "03_pulsed_output_efficiency",
+      "source": "pulsed",
+      "title": "Pulsed laser irradiation: energy branch output and efficiency",
+      "x": "Average_laser_power_W",
+      "left": "Pout_max_W",
+      "right": "Efficiency_percent",
+      "xlabel": "Average laser output power (W)",
+      "ylabel": "Maximum output power at MPP (W)",
+      "rlabel": "Power conversion efficiency (%)",
+      "ylim": [
+        0,
+        4
+      ],
+      "ystep": 0.5,
+      "yfmt": "%.1f",
+      "rlim": [
+        38,
+        50
+      ],
+      "rstep": 2,
+      "rfmt": "%.0f"
+    },
+    "font": "Liberation Serif, with SVG text converted to vector paths"
+  },
+  {
+    "source": "Data transcribed from the two user-supplied tables; no recalculation.",
+    "x": [
+      1.0,
+      2.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0
+    ],
+    "left_y": [
+      5.789,
+      5.789,
+      5.865,
+      5.881,
+      5.83,
+      5.832
+    ],
+    "right_y": [
+      0.072,
+      0.151,
+      0.307,
+      0.38,
+      0.463,
+      0.614
+    ],
+    "settings": {
+      "stem": "04_pulsed_voltage_current",
+      "source": "pulsed",
+      "title": "Pulsed laser irradiation: energy branch MPP voltage and current",
+      "x": "Average_laser_power_W",
+      "left": "Vmpp_V",
+      "right": "Impp_A",
+      "xlabel": "Average laser output power (W)",
+      "ylabel": "Voltage at MPP (V)",
+      "rlabel": "Current at MPP (A)",
+      "ylim": [
+        5.7,
+        6
+      ],
+      "ystep": 0.05,
+      "yfmt": "%.2f",
+      "rlim": [
+        0,
+        0.8
+      ],
+      "rstep": 0.1,
+      "rfmt": "%.1f"
+    },
+    "font": "Liberation Serif, with SVG text converted to vector paths"
+  }
+]
